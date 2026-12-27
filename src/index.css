@@ -1,0 +1,48 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-navy: #0b1f3a;
+  --color-slate: #46566d;
+  --color-mist: #f1f6f9;
+  --color-line: #cfdbe5;
+  --color-aqua: #2fd1d8;
+  --color-danger: #b42318;
+  --font-sans: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-white text-navy antialiased;
+  }
+  h1 {
+    @apply text-3xl font-bold sm:text-4xl;
+  }
+  h2 {
+    @apply text-2xl font-bold;
+  }
+  h3 {
+    @apply text-lg font-semibold;
+  }
+}
+
+@layer components {
+  .page {
+    @apply mx-auto w-full max-w-5xl px-4 py-12;
+  }
+  .card {
+    @apply rounded-xl border border-line bg-white p-6;
+  }
+  .text-link {
+    @apply inline-block font-semibold underline decoration-aqua decoration-2 underline-offset-4;
+  }
+  .error-text {
+    @apply text-sm font-medium text-danger;
+  }
+}
+
+/* Two colours, so the focus ring is visible on both white and navy. */
+:focus-visible,
+.peer:focus-visible + .focus-target {
+  outline: 2px solid var(--color-navy);
+  box-shadow: 0 0 0 5px var(--color-aqua);
+}
