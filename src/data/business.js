@@ -1,7 +1,7 @@
 export const business = {
-  phone: '[PHONE]',
-  email: '[EMAIL]',
-  address: '[ADDRESS]',
+  phone: '012345678',
+  email: 'shinedrive123@hotmail.com',
+  address: 'Gombak, Selangor',
   areas: 'Gombak, Sri Gombak and Batu Caves',
   hours: 'Open daily, 9:00-18:00',
 }
